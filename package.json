@@ -1,0 +1,13 @@
+{
+  "name": "nir-design-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BRTA online services, a frontend design concept for the a2i UI Design Challenge",
+  "scripts": {
+    "start": "npx --yes http-server -c-1 -p 8080 .",
+    "test": "node tests/smoke.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
